@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "img": "/asses/images/img1.jpg",
+    "price": 52400,
+    "year": 2025,
+    "marka": "mercedes",
+    "engine": "2.0 l",
+    "km": "29000 km",
+    "city": "Bakı"
+  },
+  {
+    "id": 2,
+    "img": "/asses/images/img2.jpg",
+    "price": 52000,
+    "year": 2024,
+    "marka": "bmw",
+    "engine": "3.0 l",
+    "km": "9000 km",
+    "city": "Bakı"
+  },
+  {
+    "id": 3,
+    "img": "/asses/images/img3.jpg",
+    "price": 12400,
+    "year": 2020,
+    "marka": "toyota",
+    "engine": "4.0 l",
+    "km": "91000 km",
+    "city": "Bakı"
+  },
+  {
+    "id": 4,
+    "img": "/asses/images/img4.jpg",
+    "price": 35000,
+    "year": 2017,
+    "marka": "mitsubusi",
+    "engine": "1.6 l",
+    "km": "186000 km",
+    "city": "Bakı"
+  },
+  {
+    "id": 5,
+    "img": "/asses/images/img5.jpg",
+    "price": 47400,
+    "year": 2025,
+    "marka": "mercedes",
+    "engine": "3.0 l",
+    "km": "6000 km",
+    "city": "Bakı"
+  },
+  {
+    "id": 6,
+    "img": "/asses/images/img5.jpg",
+    "price": 78400,
+    "year": 2018,
+    "marka": "mercedes",
+    "engine": "2.0 l",
+    "km": "29000 km",
+    "city": "Bakı"
+  },
+  {
+    "id": 7,
+    "img": "/asses/images/img7.jpg",
+    "price": 5200,
+    "year": 2012,
+    "marka": "mercedes",
+    "engine": "2.0 l",
+    "km": "29000 km",
+    "city": "Bakı"
+  },
+  {
+    "id": 8,
+    "img": "/asses/images/img1.jpg",
+    "price": 52400,
+    "year": 2025,
+    "marka": "mercedes",
+    "engine": "2.0 l",
+    "km": "29000 km",
+    "city": "Bakı"
+  },
+  {
+    "id": 9,
+    "img": "/asses/images/img1.jpg",
+    "price": 52400,
+    "year": 2025,
+    "marka": "mercedes",
+    "engine": "2.0 l",
+    "km": "29000 km",
+    "city": "Bakı"
+  },
+  {
+    "id": 10,
+    "img": "/asses/images/img1.jpg",
+    "price": 52400,
+    "year": 2025,
+    "marka": "mercedes",
+    "engine": "2.0 l",
+    "km": "29000 km",
+    "city": "Bakı"
+  }
+]

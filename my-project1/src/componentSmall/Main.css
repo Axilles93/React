@@ -1,0 +1,25 @@
+main {
+  display: flex;
+  flex-direction: column;
+  padding: 5px 20px;
+}
+.cards {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+}
+main h1 {
+  font-size: 25px;
+  font-weight: 700;
+}
+main h1 span {
+  font-size: 25px;
+  font-weight: 600;
+  color: darkgray;
+  margin-left: 10px;
+}
+main p {
+  color: #959595;
+  word-break: break-all;
+}

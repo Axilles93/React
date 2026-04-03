@@ -1,0 +1,64 @@
+{
+  "animals": [
+    {
+      "id": 1,
+      "name": "Leo",
+      "type": "Lion",
+      "age": 5
+    },
+    {
+      "id": 2,
+      "name": "Max",
+      "type": "Dog",
+      "age": 3
+    },
+    {
+      "id": 3,
+      "name": "Mimi",
+      "type": "Cat",
+      "age": 2
+    }
+  ],
+
+  "users": [
+    {
+      "id": 1,
+      "name": "Ali",
+      "email": "ali@mail.com",
+      "role": "admin"
+    },
+    {
+      "id": 2,
+      "name": "Leyla",
+      "email": "leyla@mail.com",
+      "role": "user"
+    },
+    {
+      "id": 3,
+      "name": "Murad",
+      "email": "murad@mail.com",
+      "role": "user"
+    }
+  ],
+
+  "movies": [
+    {
+      "id": 1,
+      "title": "Inception",
+      "year": 2010,
+      "genre": "Sci-Fi"
+    },
+    {
+      "id": 2,
+      "title": "Titanic",
+      "year": 1997,
+      "genre": "Romance"
+    },
+    {
+      "id": 3,
+      "title": "Interstellar",
+      "year": 2014,
+      "genre": "Sci-Fi"
+    }
+  ]
+}

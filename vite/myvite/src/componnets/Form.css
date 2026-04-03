@@ -1,0 +1,47 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  position: relative; /* Absolute olan elementlər buna görə hizalanacaq */
+  width: 100%;
+  height: 100vh; /* Ekranı tam örtməsi üçün vh istifadə etmək daha yaxşıdır */
+  background-color: rgb(43, 226, 89);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.bacground {
+  width: 100%;
+  height: 100%;
+  background-color: blue;
+  opacity: 0.5;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 9; /* Arxa fon təbəqəsi */
+}
+
+form {
+  position: fixed;
+  width: 350px;
+  /* height: 60px;  <-- Bunu sil, çünki 4 input 60px-ə sığmaz */
+  background-color: azure;
+  padding: 20px;
+  border-radius: 8px;
+  z-index: 99; /* Z-index arxa fondan (9) böyük olmalıdır */
+  position: relative; /* Z-index-in işləməsi üçün position vacibdir */
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+form div {
+  margin-bottom: 10px;
+}
+
+form input {
+  width: 100%;
+  padding: 8px;
+}

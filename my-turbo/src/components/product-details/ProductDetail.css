@@ -1,0 +1,153 @@
+.cardDetail {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  background-color: #fff;
+}
+
+.detailRight {
+  flex: 2;
+  padding-right: 20px;
+}
+
+.detailLeft {
+  flex: 1;
+  padding-left: 20px;
+  border-left: 1px solid #ddd;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+}
+
+.detailRight h1 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.detailImg img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.cardRefresh,
+.cardView {
+  margin-top: 10px;
+}
+
+.cardRefresh p,
+.cardView p {
+  font-weight: bold;
+}
+
+.cardRefresh span,
+.cardView span {
+  font-size: 14px;
+  color: #666;
+}
+
+.detailLeft h3 {
+  font-size: 28px;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.detailLeftLogoTitle {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.detailLeftLogo {
+  width: 40px;
+  height: 40px;
+  margin-right: 10px;
+  background-color: #e4e4e4;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.detailLeftLogo img {
+  width: 80%;
+  height: 80%;
+}
+
+.detailLeft button {
+  background-color: #4caf50;
+  color: white;
+  padding: 10px 20px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  width: 100%;
+  text-align: center;
+}
+
+.detailLeft button:hover {
+  background-color: #45a049;
+}
+
+.detailLeft button p {
+  margin: 0;
+}
+
+.detailLeft button span {
+  display: block;
+  margin-top: 5px;
+  font-size: 14px;
+}
+
+.day,
+.adress {
+  margin-top: 20px;
+}
+
+.day p,
+.adress p {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.day span,
+.adress span {
+  font-size: 14px;
+  color: #666;
+}
+
+.cardDetail a {
+  color: #007bff;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 15px;
+  display: block;
+}
+
+.cardDetail a:hover {
+  text-decoration: underline;
+}
+
+.detailLeft button:last-of-type {
+  background-color: #007bff;
+}
+
+.detailLeft button:last-of-type:hover {
+  background-color: #0056b3;
+}
+
+.btnDiler {
+  display: inline-block;
+  padding: 15px 40px;
+  text-align: center;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 1.2;
+  background-color: blue;
+  color: white;
+}

@@ -1,0 +1,35 @@
+/* Modalı saxlayan ana qablaşdırma */
+.modal-wrapper {
+  position: fixed; /* Səhifəni skrol etsən belə ekranda sabit qalsın */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center; /* Üfüqi mərkəzləmə */
+  align-items: center; /* Şaquli mərkəzləmə */
+  z-index: 1000; /* Bütün elementlərdən üstə çıxması üçün yüksək rəqəm */
+}
+
+/* Arxa fonu qaraldan təbəqə */
+.overlay {
+  position: absolute; /* modal-wrapper-ə nisbətən */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6); /* Şəffaflığı buradan tənzimləyirik */
+  backdrop-filter: blur(5px); /* Müasir görünüş üçün arxanı bulandırır */
+}
+
+/* Əsas forma pəncərəsi */
+.modal-content {
+  position: relative; /* z-index-in overlay-dən üstün olması üçün */
+  z-index: 1001; /* Overlay-dən (1000) bir vahid çox olmalıdır */
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 400px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}

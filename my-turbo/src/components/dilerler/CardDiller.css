@@ -1,0 +1,68 @@
+.cardDiler {
+  width: 420px;
+
+  background-color: rgb(181, 181, 238);
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  border-radius: 12px;
+  margin: 10px;
+}
+.cardHeader {
+  display: flex;
+  width: 100%;
+}
+.cardHeaderImg {
+  width: 50px;
+  height: 50px;
+  margin-bottom: 10px;
+}
+.cardHeaderImg img {
+  width: 100%;
+  height: 100%;
+}
+.cardTitle {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 10px;
+}
+.cardDilerBtn {
+  margin-top: 10px;
+  padding: 12px 10px;
+  width: 100%;
+  color: black;
+  background-color: ghostwhite;
+  border-radius: 8px;
+  border: 1px solid gray;
+  outline: none;
+}
+.cardTitle h4 {
+  word-break: break-all;
+  overflow: hidden;
+}
+.dilerler {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  padding: 50px;
+  width: 100%;
+  height: 100%;
+  background-color: rgb(247, 239, 230);
+}
+.cardsDiler {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  width: 100%;
+}
+.dilerlerTitle h1 {
+  font-size: 30px;
+  font-weight: 700;
+
+  padding: 8px;
+  width: 100%;
+  margin-bottom: 10px;
+}

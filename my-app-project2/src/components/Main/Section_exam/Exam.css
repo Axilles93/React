@@ -1,0 +1,11 @@
+.packages {
+  padding: 20px;
+  text-align: center;
+  background-color: rgb(175, 164, 164);
+}
+.packages h2 {
+  color: #0079b3;
+}
+.packages p {
+  color: #10191d;
+}

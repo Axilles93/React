@@ -1,0 +1,17 @@
+.listDiv {
+  width: 50%;
+
+  background-color: cadetblue;
+  padding: 20px;
+  border: 2px solid grey;
+  min-height: 200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.usersList {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  width: 100%;
+}

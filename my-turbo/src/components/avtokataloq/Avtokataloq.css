@@ -1,0 +1,25 @@
+.cataloqAll {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.cataloq {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+}
+.cataloqTop {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+.cataloqCards {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  align-items: start;
+}

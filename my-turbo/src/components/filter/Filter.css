@@ -1,0 +1,10 @@
+.marka {
+  display: flex;
+  align-items: center;
+
+  overflow: hidden;
+  padding: 10px 40px;
+  border-radius: 7px;
+  background-color: #fff;
+  cursor: pointer;
+}
